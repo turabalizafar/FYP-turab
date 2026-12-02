@@ -1,0 +1,7 @@
+# Only the code goes to GitHub; data, model files, reports and notes stay local.
+/*
+!/.gitignore
+!/notebooks/
+!/gee/
+!/cells/
+.DS_Store
