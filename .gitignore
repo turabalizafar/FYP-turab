@@ -1,7 +1,6 @@
-# Only the code goes to GitHub; data, model files, reports and notes stay local.
-/*
-!/.gitignore
-!/notebooks/
-!/gee/
-!/cells/
+# Everything goes to GitHub except Mac/WPS temporary files and the unsplit model zip.
+# GitHub refuses files over 100 MB, so the zip is uploaded in 90 MB parts next to it
+# (see processed/chronos2/HOW_TO_JOIN_MODEL_ZIP.txt).
 .DS_Store
+.~*
+processed/chronos2/drought_model_full_lr1e-6.zip

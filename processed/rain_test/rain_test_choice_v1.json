@@ -1,0 +1,14 @@
+{
+  "choice": "B",
+  "avg_rmse_A": 0.34588366746902466,
+  "avg_rmse_B": 0.3112635016441345,
+  "row_order_check_max_diff": 1.430511474609375e-06,
+  "rule": "B only if its average RMSE over +1..+10 on validation training locations is lower than A",
+  "rain_used": "CHIRPS rain of the forecast days (stand-in for satellite rain; best case)",
+  "horizon_days": 10,
+  "every": 7,
+  "validation": [
+    "2021-01-01",
+    "2022-12-31"
+  ]
+}

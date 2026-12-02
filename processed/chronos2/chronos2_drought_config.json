@@ -1,0 +1,50 @@
+{
+  "model_dir": "/kaggle/working/processed/chronos2/ft_full_lr1e-6",
+  "base_model": "amazon/chronos-2",
+  "variant": "full_lr1e-6",
+  "context_days": 365,
+  "horizon_days": 5,
+  "variables": [
+    "ddi",
+    "sm_z",
+    "pet_z",
+    "spi30",
+    "sm_root",
+    "sm_l1",
+    "sm_l4",
+    "t2m",
+    "dew",
+    "pet",
+    "rain_era5",
+    "rain_chirps",
+    "spi_missing",
+    "doy_sin",
+    "doy_cos"
+  ],
+  "log1p_variables": [
+    "rain_era5",
+    "rain_chirps"
+  ],
+  "clip_at_zero": [
+    "sm_root",
+    "sm_l1",
+    "sm_l4",
+    "pet"
+  ],
+  "tier_edges": [
+    0.5,
+    1.0,
+    1.5
+  ],
+  "tiers": [
+    "No-Risk",
+    "Watch",
+    "Warning",
+    "Severe"
+  ],
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ]
+}

@@ -1,0 +1,9 @@
+The fine-tuned model zip (drought_model_full_lr1e-6.zip, 428 MB) is too big for GitHub (limit 100 MB per file),
+so it is stored here in 5 parts of 90 MB: drought_model_full_lr1e-6.zip.part-aa ... part-ae.
+
+Join the parts back into the zip:
+  Mac / Linux / Colab:  cat drought_model_full_lr1e-6.zip.part-* > drought_model_full_lr1e-6.zip
+  Windows (cmd):        copy /b drought_model_full_lr1e-6.zip.part-aa+drought_model_full_lr1e-6.zip.part-ab+drought_model_full_lr1e-6.zip.part-ac+drought_model_full_lr1e-6.zip.part-ad+drought_model_full_lr1e-6.zip.part-ae drought_model_full_lr1e-6.zip
+
+Check: the MD5 of the joined zip must be 65bf5e42d359c2dae82e533e1a71c93e
+  Mac: md5 drought_model_full_lr1e-6.zip     Linux/Colab: md5sum drought_model_full_lr1e-6.zip
